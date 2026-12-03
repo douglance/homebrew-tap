@@ -1,25 +1,25 @@
 class Vcsql < Formula
   desc "SQL query engine for Git repository data"
   homepage "https://github.com/douglance/devsql"
-  version "0.7.0"
+  version "0.8.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/douglance/devsql/releases/download/v0.7.0/vcsql-aarch64-apple-darwin.tar.xz"
-      sha256 "269472ce17b650074e16dd678f3673f7c1e459142dbe9b15ca83ea2d69877c8a"
+      url "https://github.com/douglance/devsql/releases/download/v0.8.1/vcsql-aarch64-apple-darwin.tar.xz"
+      sha256 "a240130d980af24f008816ddfd3633e62835be79ea665634689e57145c370e4c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/douglance/devsql/releases/download/v0.7.0/vcsql-x86_64-apple-darwin.tar.xz"
-      sha256 "6f84350533b602d83b721269ebdf211e255a369826b5cfe07d7acaa19f618ea5"
+      url "https://github.com/douglance/devsql/releases/download/v0.8.1/vcsql-x86_64-apple-darwin.tar.xz"
+      sha256 "2abded8d86f6a414fb73343cc42c54455a9efa867c8bb87b47b4881d60b5a64d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/douglance/devsql/releases/download/v0.7.0/vcsql-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "0b9a769f14e3a7bc5e0ceacbe5409ef8c76999d292587e7e2a87c3746b6fe3d6"
+      url "https://github.com/douglance/devsql/releases/download/v0.8.1/vcsql-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "2b2bcd9b17935c9ad700a55d060b9a90dbf2e3dea576b5447ee4468f4febae61"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/douglance/devsql/releases/download/v0.7.0/vcsql-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f130ade2e4e9fae5db4c7bcf194c64423442bcec7baf5bc1bba280a127b0e7a9"
+      url "https://github.com/douglance/devsql/releases/download/v0.8.1/vcsql-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7396ff290e70ef20e2f2ab6a59f548f587e4d250803f95917a281acf0a6d0a81"
     end
   end
   license "MIT"
