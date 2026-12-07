@@ -1,25 +1,25 @@
 class Ccql < Formula
   desc "Claude Code Query Language - SQL query engine for Claude Code data"
   homepage "https://github.com/douglance/devsql"
-  version "0.8.3"
+  version "0.8.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/douglance/devsql/releases/download/v0.8.3/ccql-aarch64-apple-darwin.tar.xz"
-      sha256 "cd73b0fb6e8185ecfa8bde48a18253c81d5b1a6419fa64d654e1df3a9adb13e9"
+      url "https://github.com/douglance/devsql/releases/download/v0.8.4/ccql-aarch64-apple-darwin.tar.xz"
+      sha256 "0a03d21e7259f00097fde2eab53d6dc9c035ce47ad7a04f6bad9cc749087a75c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/douglance/devsql/releases/download/v0.8.3/ccql-x86_64-apple-darwin.tar.xz"
-      sha256 "b9d2fd50f673bce5eafa174bc90a4a774ce59792b7644498a629f8af396c22c6"
+      url "https://github.com/douglance/devsql/releases/download/v0.8.4/ccql-x86_64-apple-darwin.tar.xz"
+      sha256 "f0f66a4d50a468e504e41cc72e433bb0485637771f53c2adcf4bfc316de56025"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/douglance/devsql/releases/download/v0.8.3/ccql-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "400c49c7c42f4c2386f60d30d93b44959b4051295da6ae0f3c75383da053352a"
+      url "https://github.com/douglance/devsql/releases/download/v0.8.4/ccql-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0d892aff1effaf55755dc3ab55d027ebda46f03274a025b0566703812a397294"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/douglance/devsql/releases/download/v0.8.3/ccql-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b30e568fc84253c4310d23a2897b7e9e8c4289c184cb62ea8b2970fbb135ac54"
+      url "https://github.com/douglance/devsql/releases/download/v0.8.4/ccql-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "62142e0cde287e95ac5f43e8904bb5b6d59ca5ea5b334c53f32b330d5789c68e"
     end
   end
   license "MIT"
