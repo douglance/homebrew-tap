@@ -1,25 +1,25 @@
 class Devsql < Formula
   desc "Code Mode across AI coding history, shell history, Git, and source code"
   homepage "https://github.com/douglance/devsql"
-  version "0.8.4"
+  version "0.8.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/douglance/devsql/releases/download/v0.8.4/devsql-aarch64-apple-darwin.tar.xz"
-      sha256 "3113be1d6588fbbfa3b674a05fc9b4069204953657bd8f2e25e63aa7fb91691e"
+      url "https://github.com/douglance/devsql/releases/download/v0.8.5/devsql-aarch64-apple-darwin.tar.xz"
+      sha256 "818008731e26582d8a183028396d4c6f1041ed256ab4acd97cb9278855f028b3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/douglance/devsql/releases/download/v0.8.4/devsql-x86_64-apple-darwin.tar.xz"
-      sha256 "089fd42389e79adab8285c4d2e9d45e584492920a7da52437b2bf21fd6da3513"
+      url "https://github.com/douglance/devsql/releases/download/v0.8.5/devsql-x86_64-apple-darwin.tar.xz"
+      sha256 "807cdb38aeff5f8adeb6228883f30b4eb6d8a2dfd5753a32dd8d324d9eaed020"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/douglance/devsql/releases/download/v0.8.4/devsql-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "28933411abe3a8e95f64d70c6e95a5a54d141071e608528df9f16f4823cc87cf"
+      url "https://github.com/douglance/devsql/releases/download/v0.8.5/devsql-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "efa029af70d50e9f668ad1b8134eacf1a8157792b1e25eb9547537c24fe7fd5b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/douglance/devsql/releases/download/v0.8.4/devsql-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "eda0357d64ed2c612db8170f6a4ae0f65faf1019133ea15c785e1c2b6e8efd56"
+      url "https://github.com/douglance/devsql/releases/download/v0.8.5/devsql-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9acaf9eca5b86df8611f3afd73b5e3f656a42e23fa3fd901e84cb64982e56e2b"
     end
   end
   license "MIT"
